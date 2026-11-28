@@ -8,7 +8,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public class ArmaEncantadaTest {
 
-    /** Encantamento vazio, so para provar que a base repassa tudo para a arma original. */
     private static class SemEfeito extends ArmaEncantada {
         SemEfeito(Arma arma) {
             super(arma);

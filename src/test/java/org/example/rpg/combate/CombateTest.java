@@ -176,7 +176,6 @@ public class CombateTest {
                 () -> new Combate(FonteFixa.faces(1), new PublicadorDeEventos()).getTurnoAtual());
     }
 
-    /** Combatente de teste que escolhe alvo sozinho, como um monstro. */
     private static class CombatenteComEstrategia extends CombatenteFalso {
         private final EstrategiaDeAlvo estrategia;
 

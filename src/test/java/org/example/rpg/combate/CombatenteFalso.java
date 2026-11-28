@@ -4,7 +4,6 @@ import org.example.rpg.dados.FonteAleatoria;
 import org.example.rpg.regras.Dano;
 import org.example.rpg.regras.TipoDeDano;
 
-/** Apoio para os testes: combatente simples, sem regras, com vida e dano fixos. */
 public class CombatenteFalso implements Combatente {
 
     private final String nome;
